@@ -62,6 +62,22 @@
 
 > > <img width="847" height="667" alt="image" src="https://github.com/user-attachments/assets/655e5d2d-5e49-446a-9b6b-1a603aa747b8" />
 
-*** 
+> > <img width="1017" height="605" alt="image" src="https://github.com/user-attachments/assets/f7e95dd3-5439-40cd-8d56-e13f55a90177" />
 
-> 
+> > <img width="867" height="591" alt="image" src="https://github.com/user-attachments/assets/34083a65-dcb3-48ef-9bb9-6931463d6e50" />
+
+***
+***
+
+# **Function/Event Type**
+
+> When overriding a **``function``** or **``event``**, you will see a label indicating that this function is overridden from C++, or that it is your custom event from Blueprints.
+
+> > <img width="331" height="623" alt="image" src="https://github.com/user-attachments/assets/82cf3986-27b2-4e53-b77e-4e5db1049e72" />
+
+> > <img width="872" height="320" alt="image" src="https://github.com/user-attachments/assets/acfcbbac-732c-42df-b2e6-889e26957598" />
+
+> > <img width="567" height="255" alt="image" src="https://github.com/user-attachments/assets/d3bbc6da-04e1-4385-86d4-cfa900b8a9ee" />
+
+
+
